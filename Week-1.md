@@ -1,7 +1,21 @@
-### Maandag 4 maart
-### Dinsdag 5 maart
-### Woensdag 6 maart
-### Donderdag 7 maart
-### Vrijdag 8 maart
+##  Maandag 4 maart
+
+### Analyseren
+Vandaag hebben we de briefing gekregen van de opdrachtgever.
+
+### Analyser: Debriefing
+Hieronder een link naar de debriefing:
+https://docs.google.com/document/d/113C6I_fCrS5Vt2whuVcnBmZh7xV5hFLcrwEBGxhp6og/edit
+
+## Dinsdag 5 maart
+
+### Bouwen: Klaarzetten 
+
+### Ontwerpen: Schetsen
+
+
+## Woensdag 6 maart
+## Donderdag 7 maart
+## Vrijdag 8 maart
 
 
