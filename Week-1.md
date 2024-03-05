@@ -9,10 +9,9 @@ https://docs.google.com/document/d/113C6I_fCrS5Vt2whuVcnBmZh7xV5hFLcrwEBGxhp6og/
 
 ## Dinsdag 5 maart
 
-### Bouwen: Klaarzetten 
+### Bouwen: Klaarzetten index ejs, node js, server js
 
 ### Ontwerpen: Schetsen
-
 
 ## Woensdag 6 maart
 ## Donderdag 7 maart
