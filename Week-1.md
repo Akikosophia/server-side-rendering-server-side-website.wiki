@@ -3,7 +3,7 @@
 ### Analyseren
 Vandaag hebben we de briefing gekregen van de opdrachtgever.
 
-### Analyser: Debriefing
+### Analyseren: Debriefing
 Hieronder een link naar de debriefing:
 https://docs.google.com/document/d/113C6I_fCrS5Vt2whuVcnBmZh7xV5hFLcrwEBGxhp6og/edit
 
