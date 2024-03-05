@@ -7,6 +7,13 @@ Vandaag hebben we de briefing gekregen van de opdrachtgever.
 Hieronder een link naar de debriefing:
 https://docs.google.com/document/d/113C6I_fCrS5Vt2whuVcnBmZh7xV5hFLcrwEBGxhp6og/edit
 
+### Analyseren: Sitemap
+<img width="650" alt="Scherm­afbeelding 2024-03-05 om 15 04 01" src="https://github.com/Akikosophia/server-side-rendering-server-side-website/assets/144008863/c7949de5-7a2a-4913-b13c-6d397bbd2bf9">
+
+### Analyseren: Mindmap
+
+<img width="700" alt="Scherm­afbeelding 2024-03-05 om 15 24 08" src="https://github.com/Akikosophia/server-side-rendering-server-side-website/assets/144008863/53eaf7cd-51fd-45f3-8f3e-cd41f9d8c4b9">
+
 ## Dinsdag 5 maart
 
 ### Bouwen: Klaarzetten index ejs, node js, server js
