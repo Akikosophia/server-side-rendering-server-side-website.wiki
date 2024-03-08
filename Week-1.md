@@ -23,8 +23,6 @@ Hier hebben we een mindmap oba
 
 ### Ontwerpen: Schetsen
 
-Dit zijn wat schetsen die ik al had gemaakt
-
 ## Woensdag 6 maart
 
 ### Ontwerpen: Uml diagram
