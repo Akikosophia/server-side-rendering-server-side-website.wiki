@@ -27,7 +27,7 @@ Dit zijn wat schetsen die ik al had gemaakt
 
 ## Woensdag 6 maart
 
-### Ontwerpen: Ulm diagram
+### Ontwerpen: Uml diagram
 
 ### Bouwen: Setup 
 
