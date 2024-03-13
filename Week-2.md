@@ -9,11 +9,11 @@ Ontwerpen: Inspiratie
 ### Bouwen: Menu framework
 We konden de code overnemen van een eerder project van Oba deze heb ik geimplementeerd in mijn eigen code.
 
-### Ontwerp: Figma 
+### Ontwerp: Figma ideeën
 
 ### Woensdag 13 maart
 
-
+### Analyseren
 
 ### Donderdag 14 maart
 
