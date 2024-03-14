@@ -49,4 +49,7 @@ Heel veel boeken geen geplande activiteiten laat je dan wel of niet iets zien?
 ### Algemene feedback
 In de familie overzicht willen wij ook deze punten kunnen zien bijvoorbeeld te laat met het terugbrengen van je boek en of je boek beschikbaar is.
 
+### Nieuwe sitemap
+
+
 ### Vrijdag 15 maart
