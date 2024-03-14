@@ -17,7 +17,7 @@ We konden de code overnemen van een eerder project van Oba deze heb ik geïmplem
 [Code bouwen van sidebar](https://github.com/Akikosophia/server-side-rendering-server-side-website/blob/6d260e2f0d7b8ec7288e87ea05d55db9f04b905f/public/sidebar.css#L86-L419)
 
 ### Ontwerp: Figma ideeën
-Ik heb hier al wat ontwerpen gemaakt
+Hier heb ik wat figma ontwerpen gemaakt
 
 <img width="674" alt="Scherm­afbeelding 2024-03-14 om 13 54 39" src="https://github.com/Akikosophia/server-side-rendering-server-side-website/assets/144008863/5338952b-5268-4fe3-8d13-3fff4d777fb9">
 
