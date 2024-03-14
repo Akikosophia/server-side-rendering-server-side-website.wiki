@@ -35,7 +35,7 @@ Ik ben naar de popup van Oba geweest want hier hadden wij onze review met de opd
 * Font Avenir ontbreekt nog
 * In de sidebar kunnen we dingen samen voegen: reserveringen & wenslijst samenvoegen ,deposito’s & betaal gegevens, familie beheer() ** admin, kinderen.
 
-### Waar wij zelf nog over na mogen denken voor de volgende keer?
+### Voor de volgende keer?
 Welke informatie blijft ook zichtbaar als het er niet is?
 Heel veel boeken geen geplande activiteiten laat je dan wel of niet iets zien?
 
