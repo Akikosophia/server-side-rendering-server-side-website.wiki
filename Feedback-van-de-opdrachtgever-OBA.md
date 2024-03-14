@@ -4,12 +4,13 @@
 Ik ben naar de popup van Oba geweest want hier hadden wij onze review met de opdrachtgever. We hadden wel een aantal vragen voor de opdrachtgever omdat er toch een aantal dingen niet duidelijk waren. Hiervoor hadden wij al eerder gemaild, maar de opdrachtgever had geen tijd om daar op te reageren dus hebben wij afgesproken om dit tijdens onze sprint review te doen.
 
 ### Mijn persoonlijke feedback
-Sidebar zoek resultaten moet ook boven toegevoegd worden
-Sidebar functionaliteit (hoofdbeheerder) toevoegen
-Oba logo uit de sidebar
-Font Avenir ontbreekt nog
-In de sidebar kunnen we dingen samen voegen: reserveringen & wenslijst samenvoegen ,deposito’s & betaal gegevens, familie beheer() ** admin, kinderen.
-Voor de volgende keer?
+* Sidebar zoek resultaten moet ook boven toegevoegd worden
+* Sidebar functionaliteit (hoofdbeheerder) toevoegen
+* Oba logo uit de sidebar
+* Font Avenir ontbreekt nog
+* In de sidebar kunnen we dingen samen voegen: reserveringen & wenslijst samenvoegen ,deposito’s & betaal gegevens, familie beheer() ** admin, kinderen.
+
+### Voor de volgende keer?
 Welke informatie blijft ook zichtbaar als het er niet is? Heel veel boeken geen geplande activiteiten laat je dan wel of niet iets zien?
 
 ### Algemene feedback
