@@ -48,7 +48,7 @@ In de familie overzicht willen wij ook deze punten kunnen zien bijvoorbeeld te l
 
 ### Waar ga ik nu mee verder
 
-Voor de volgende keer wil ik de feedback meenemen die ik van de opdrachtgever heb gekregen. Ook zijn de vragen beantwoord die ik wel nodig had om verder te kunnen. Ik ga verder met de ontwerp fase, ik ga mijn ideeën verder uitwerken in Figma. En vanuit ga daar ga ik verder met het coderen.
+Voor de volgende keer wil ik de feedback meenemen die ik van de opdrachtgever heb gekregen. Ook zijn de vragen beantwoord die ik wel nodig had om verder te kunnen. Ik ga verder met de ontwerpen en ik ga mijn ideeën verder uitwerken in Figma. En vanuit daar ga ik verder met het coderen.
 
 ### Vrijdag 15 maart
 
