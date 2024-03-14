@@ -24,7 +24,7 @@ Afbeeldingen
 ### Woensdag 13 maart
 
 ### Analyseren: vragen voorbereiden voor de sprint review
-We hadden eerder al een mail gestuurd met daarin al wat vragen maar daar was nog geen tijd voor om daarop te reageren vanuit de opdrachtgever dus dit doen we nu ook tijdens onze sprint review en hiervoor hadden we ook nog wat andere vragen voor bedacht. 
+We hadden eerder al een mail gestuurd met daarin al wat vragen maar daar was nog geen tijd voor om daarop te reageren vanuit de opdrachtgever dus we hebben afgesproken om dit tijdens onze review te doen en hiervoor had ik ook nog wat andere vragen bedacht. 
 
 ### Donderdag 14 maart
 
