@@ -52,3 +52,4 @@ Voor de volgende keer wil ik de feedback meenemen die ik van de opdrachtgever he
 
 ### Vrijdag 15 maart
 
+### Intregeren: Publiceren van mijn website
