@@ -15,7 +15,7 @@ We konden de code overnemen van een eerder project van Oba deze heb ik geïmplem
 [Code bouwen van sidebar](https://github.com/Akikosophia/server-side-rendering-server-side-website/blob/6d260e2f0d7b8ec7288e87ea05d55db9f04b905f/views/overview.ejs#L6-L135)
 
 ### CSS
-https://github.com/Akikosophia/server-side-rendering-server-side-website/blob/6d260e2f0d7b8ec7288e87ea05d55db9f04b905f/public/sidebar.css#L86-L419
+[Code bouwen van sidebar](https://github.com/Akikosophia/server-side-rendering-server-side-website/blob/6d260e2f0d7b8ec7288e87ea05d55db9f04b905f/public/sidebar.css#L86-L419)
 
 ### Ontwerp: Figma ideeën
 
