@@ -2,9 +2,10 @@
 
 ### Bouwen: Refactoren
 
-### Ontwerpen: Inspiratie op doen
+### Ontwerpen: Inspiratie op doen 
+Hier heb ik wat inspiratie opgedaan voor oba
 
-Afbeeldingen
+<img width="1440" alt="Scherm­afbeelding 2024-03-14 om 13 02 38" src="https://github.com/Akikosophia/server-side-rendering-server-side-website/assets/144008863/71e22237-f4ec-49ff-9585-272cd634934c">
 
 ### Dinsdag 12 maart
 
