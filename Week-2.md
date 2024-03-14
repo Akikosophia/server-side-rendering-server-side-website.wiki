@@ -1,7 +1,5 @@
 ### Maandag 11 maart
 
-### Bouwen: Refactoren
-
 ### Ontwerpen: Inspiratie op doen 
 Hier heb ik wat inspiratie opgedaan voor oba
 
@@ -19,18 +17,18 @@ We konden de code overnemen van een eerder project van Oba deze heb ik geïmplem
 [Code bouwen van sidebar](https://github.com/Akikosophia/server-side-rendering-server-side-website/blob/6d260e2f0d7b8ec7288e87ea05d55db9f04b905f/public/sidebar.css#L86-L419)
 
 ### Ontwerp: Figma ideeën
-<img width="674" alt="Scherm­afbeelding 2024-03-14 om 13 54 39" src="https://github.com/Akikosophia/server-side-rendering-server-side-website/assets/144008863/5338952b-5268-4fe3-8d13-3fff4d777fb9">
+Ik heb hier al wat beginnende ontwerpen gemaakt
 
-Afbeeldingen
+<img width="674" alt="Scherm­afbeelding 2024-03-14 om 13 54 39" src="https://github.com/Akikosophia/server-side-rendering-server-side-website/assets/144008863/5338952b-5268-4fe3-8d13-3fff4d777fb9">
 
 ### Woensdag 13 maart
 
 ### Analyseren: vragen voorbereiden voor de sprint review
-We hadden eerder al een mail gestuurd met daarin al wat vragen maar daar was nog geen tijd voor om daarop te reageren vanuit de opdrachtgever dus we hebben afgesproken om dit tijdens onze review te doen en hiervoor had ik ook nog wat andere vragen bedacht. 
+We hadden eerder al een mail gestuurd met daarin al wat vragen maar daar was nog geen tijd voor om daarop te reageren vanuit de opdrachtgever dus we hebben afgesproken om dit tijdens onze sprint review te doen en hiervoor had ik ook nog wat andere vragen bedacht. 
 
 ### Donderdag 14 maart
 
-## Testen: Review opdrachtgever Oba
+## Testen: Sprint review opdrachtgever Oba
 
 ### Feedback van de opdrachtgever
 
@@ -49,6 +47,5 @@ Heel veel boeken geen geplande activiteiten laat je dan wel of niet iets zien?
 
 ### Algemene feedback
 In de familie overzicht willen wij ook deze punten kunnen zien bijvoorbeeld te laat met het terugbrengen van je boek en of je boek beschikbaar is.
-
 
 ### Vrijdag 15 maart
