@@ -48,4 +48,7 @@ Heel veel boeken geen geplande activiteiten laat je dan wel of niet iets zien?
 ### Algemene feedback
 In de familie overzicht willen wij ook deze punten kunnen zien bijvoorbeeld te laat met het terugbrengen van je boek en of je boek beschikbaar is.
 
+Voor de volgende keer wil ik de feedback meenemen die ik van de opdrachtgever heb gekregen, ook zijn de vragen beantwoord die ik wel nodig had om verder te kunnen!
+
 ### Vrijdag 15 maart
+
