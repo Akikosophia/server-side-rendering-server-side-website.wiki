@@ -2,7 +2,9 @@
 
 ### Bouwen: Refactoren
 
-Ontwerpen: Inspiratie
+### Ontwerpen: Inspiratie op doen
+
+Afbeeldingen
 
 ### Dinsdag 12 maart
 
@@ -11,7 +13,12 @@ We konden de code overnemen van een eerder project van Oba deze heb ik geïmplem
 
 ### Ontwerp: Figma ideeën
 
+Afbeeldingen
+
 ### Woensdag 13 maart
+
+### Analyseren: vragen voorbereiden voor de sprint review
+We hadden eerder al een mail gestuurd met daarin wat vragen maar daar was nog geen tijd voor om daarop te reageren vanuit de opdrachtgever dus dit doen we nu ook tijdens onze sprint review.
 
 ### Donderdag 14 maart
 
@@ -29,10 +36,10 @@ Ik ben naar de popup van Oba geweest want hier hadden wij onze review met de opd
 * In de sidebar kunnen we dingen samen voegen: reserveringen & wenslijst samenvoegen ,deposito’s & betaal gegevens, familie beheer() ** admin, kinderen.
 
 ### Waar wij zelf nog over na mogen denken voor de volgende keer?
-
 Welke informatie blijft ook zichtbaar als het er niet is?
 Heel veel boeken geen geplande activiteiten laat je dan wel of niet iets zien?
 
+### Algemene feedback
 In de familie overzicht willen wij ook deze punten kunnen zien bijvoorbeeld te laat met het terugbrengen van je boek en of je boek beschikbaar is.
 
 ### Vrijdag 15 maart
