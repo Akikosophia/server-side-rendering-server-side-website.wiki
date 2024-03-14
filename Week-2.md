@@ -11,6 +11,8 @@ Afbeeldingen
 ### Bouwen: Menu framework
 We konden de code overnemen van een eerder project van Oba deze heb ik geïmplementeerd in mijn eigen code.
 
+[Code bouwen van sidebar](https://github.com/Akikosophia/server-side-rendering-server-side-website/blob/6d260e2f0d7b8ec7288e87ea05d55db9f04b905f/views/overview.ejs#L6-L135)
+
 ### Ontwerp: Figma ideeën
 
 Afbeeldingen
