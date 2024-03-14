@@ -19,10 +19,9 @@ We konden de code overnemen van een eerder project van Oba deze heb ik geïmplem
 
 ### Feedback van de opdrachtgever
 
-Ik ben naar de popup van Oba geweest want hier hadden wij onze review met de opdrachtgever.
+Ik ben naar de popup van Oba geweest want hier hadden wij onze review met de opdrachtgever. We hadden wel een aantal vragen voor de opdrachtgever omdat er toch een aantal dingen niet duidelijk waren. Hiervoor hadden wij al eerder gemaild, maar de opdrachtgever had geen tijd om daar op te reageren dus hebben wij afgesproken om dit tijdens onze sprint review te doen.
 
 ### Mijn feedback
-
 * Sidebar zoek resultaten moet ook boven toegevoegd worden 
 * Sidebar functionaliteit (hoofdbeheerder) toevoegen
 * Oba logo uit de sidebar
