@@ -15,7 +15,7 @@ We hebben hier wat schetsen gemaakt van het versturen van data, door een like bu
 
 Ontwerpen : UML diagram Schets
 
-UML diagram schets van de website van de pagina
+* UML diagram schets van de website van de pagina
 <img src="https://github.com/Akikosophia/server-side-rendering-server-side-website/assets/144008863/17c30ce2-1c58-45d7-aa58-0c04e81bae21" width="400" height="300">
 
 ### Woensdag 20 maart
@@ -26,7 +26,6 @@ Nieuwe wireflow van de interactie met de states
 
 <img src="https://github.com/Akikosophia/server-side-rendering-server-side-website/assets/144008863/41ef669d-fa3e-4506-a3d1-dcbf6f6ceafa" width="400" height="300">
 
-![20240322_115001](https://github.com/Akikosophia/server-side-rendering-server-side-website/assets/144008863/41ef669d-fa3e-4506-a3d1-dcbf6f6ceafa)
 
 
 ### Donderdag 21 maart
