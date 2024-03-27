@@ -3,6 +3,13 @@
 ### Analyseren
 Vandaag hebben we de briefing gekregen van de opdrachtgever.
 
+### Analyseren: User stories
+* Userstorie 1: Als OBA lid wil ik de zoekresultaten kunnen filteren of sorteren, zodat ik gericht kan zoeken naar interessante boeken. Userstorie 2: Als OBA lid wil ik na het zoeken details van een boek kunnen bekijken, om te beoordelen of ik het boek wil lezen.
+
+Ontwerpvraag: Als familiebeheerder willen ze graag overzicht kunnen zien van de rest van de familie leden bijvoorbeeld welke boeken zei hebben gereserveerd, wanneer deze terug moeten worden gebracht, informatie over het abonnement type en ze willen de optie hebben om dit ook aan te kunnen passen. En verder willen ze ook inzicht hebben over de betaalgegevens of eventuele boetes.
+
+Eisen van de opdrachtgever: Ze willen graag dat de website toegankelijk is voor iedereen. Hiermee bedoelen ze dat de visuele hierachie zo simpel mogelijk moet zijn om te weten waar je naar toe moet navigeren.
+
 ### Analyseren: Debriefing
 Hieronder een link naar de debriefing:
 https://docs.google.com/document/d/113C6I_fCrS5Vt2whuVcnBmZh7xV5hFLcrwEBGxhp6og/edit
