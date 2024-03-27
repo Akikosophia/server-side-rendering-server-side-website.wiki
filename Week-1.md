@@ -39,14 +39,21 @@ De diagram is wel aangepast ondertussen.
 
 ### Bouwen: Setup 
 
-code
+* Hier laat ik zien dat ik een foreach loop gebruik om de items die we in directus hebben staan op te halen
 
+[EJS](https://github.com/Akikosophia/server-side-rendering-server-side-website/blob/07701d2daa31bd1ab8ee9a17db889db4a52ed343/views/overview.ejs#L143-L152)
+
+* Hier geef ik aan dat ik die data van de items wil zien in op de pagina van de overview
+
+[Server.js](https://github.com/Akikosophia/server-side-rendering-server-side-website/blob/07701d2daa31bd1ab8ee9a17db889db4a52ed343/server.js#L48-L56)
 
 ## Donderdag 7 maart
 
 ### Bouwen: Setup 
 
-code
+[EJS](https://github.com/Akikosophia/server-side-rendering-server-side-website/blob/07701d2daa31bd1ab8ee9a17db889db4a52ed343/views/detail.ejs#L138-L140)
+
+[Server JS](https://github.com/Akikosophia/server-side-rendering-server-side-website/blob/07701d2daa31bd1ab8ee9a17db889db4a52ed343/server.js#L58-L66)
 
 ## Vrijdag 8 maart
 
